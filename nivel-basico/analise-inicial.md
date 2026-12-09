@@ -144,11 +144,40 @@ Mensagem do aluno:
 
 "Estou tentando entrar no AVA, mas aparece uma mensagem dizendo que minha senha está inválida. Já tentei novamente e não consigo acessar as aulas."
 
-**Modelo utilizado:** Gemini
+**Resultados obtidos:**
 
-**Resultado obtido:**
+Gemini:
 - Categoria: Acesso ao AVA
-- Justificativa: O aluno relata dificuldade para entrar no Ambiente Virtual de Aprendizagem (AVA) devido a uma mensagem de senha inválida, impedindo o acesso às aulas.
+- Justificativa: Identificou corretamente a dificuldade de acesso causada pela senha inválida.
 - Necessita de revisão humana: Não.
 
-**Avaliação:** O resultado foi considerado correto. O modelo identificou adequadamente o assunto da mensagem e apresentou uma justificativa coerente, seguindo o formato definido no prompt.
+ChatGPT:
+- Categoria: Acesso ao AVA
+- Justificativa: Identificou corretamente a dificuldade de acesso causada pela senha inválida.
+- Necessita de revisão humana: Não.
+
+**Comparação e avaliação:**
+
+Os dois modelos apresentaram resultados equivalentes. Ambos identificaram corretamente a categoria, forneceram justificativas coerentes e entenderam que não havia necessidade de revisão humana para classificar essa mensagem.
+
+O resultado indica que o prompt conseguiu orientar os dois modelos na identificação de uma solicitação simples e objetiva.
+
+### Teste 2 — Pagamento não identificado
+
+**Mensagem utilizada:**
+
+"Realizei o pagamento da mensalidade há três dias, mas no sistema ainda aparece como pendente. Gostaria de saber se meu pagamento foi identificado."
+
+**Resultados obtidos:**
+
+Gemini:
+- Categoria: Pagamento
+- Justificativa: Identificou corretamente a situação relatada pelo aluno.
+- Necessita de revisão humana: Não.
+
+ChatGPT:
+- Categoria: Pagamento
+- Justificativa: Identificou corretamente a solicitação e destacou a necessidade de verificar o registro financeiro.
+- Necessita de revisão humana: Sim.
+
+**Avaliação:** Os dois modelos classificaram corretamente a mensagem. Entretanto, apresentaram diferenças na indicação de revisão humana. O ChatGPT demonstrou maior cautela por se tratar de uma informação financeira que precisa ser confirmada no sistema da instituição.
