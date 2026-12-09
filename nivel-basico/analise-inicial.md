@@ -156,11 +156,28 @@ ChatGPT:
 - Justificativa: Identificou corretamente a dificuldade de acesso causada pela senha inválida.
 - Necessita de revisão humana: Não.
 
+Claude:
+- Categoria: Acesso ao AVA
+- Justificativa: Identificou corretamente o problema técnico de login causado pela senha inválida e a impossibilidade de acessar as aulas.
+- Necessita de revisão humana: Não.
+
+DeepSeek:
+- Categoria: Acesso ao AVA
+- Justificativa: Identificou corretamente a dificuldade de acesso causada pela senha inválida.
+- Necessita de revisão humana: Não.
+
+Microsoft Copilot:
+- Categoria: Acesso ao AVA
+- Justificativa: Identificou corretamente o problema de acesso causado pela senha inválida.
+- Necessita de revisão humana: Não.
+
 **Comparação e avaliação:**
 
-Os dois modelos apresentaram resultados equivalentes. Ambos identificaram corretamente a categoria, forneceram justificativas coerentes e entenderam que não havia necessidade de revisão humana para classificar essa mensagem.
+Os cinco modelos avaliados (Gemini, ChatGPT, Claude, DeepSeek e Microsoft Copilot) apresentaram resultados equivalentes neste teste.
 
-O resultado indica que o prompt conseguiu orientar os dois modelos na identificação de uma solicitação simples e objetiva.
+Todos identificaram corretamente a categoria Acesso ao AVA, apresentaram justificativas coerentes e indicaram que não era necessária revisão humana para realizar a classificação.
+
+O resultado demonstra que os cinco modelos conseguiram interpretar corretamente uma solicitação simples e objetiva. Entretanto, esse único teste não permite afirmar que os modelos possuem o mesmo desempenho em todas as situações. São necessários testes adicionais com diferentes categorias e níveis de complexidade.
 
 ### Teste 2 — Pagamento não identificado
 
@@ -180,4 +197,25 @@ ChatGPT:
 - Justificativa: Identificou corretamente a solicitação e destacou a necessidade de verificar o registro financeiro.
 - Necessita de revisão humana: Sim.
 
-**Avaliação:** Os dois modelos classificaram corretamente a mensagem. Entretanto, apresentaram diferenças na indicação de revisão humana. O ChatGPT demonstrou maior cautela por se tratar de uma informação financeira que precisa ser confirmada no sistema da instituição.
+Claude:
+- Categoria: Pagamento
+- Justificativa: Identificou corretamente a solicitação de confirmação de pagamento.
+- Necessita de revisão humana: Não.
+
+DeepSeek:
+- Categoria: Pagamento
+- Justificativa: Identificou corretamente a solicitação de confirmação de pagamento.
+- Necessita de revisão humana: Não.
+
+Microsoft Copilot:
+- Categoria: Pagamento
+- Justificativa: Identificou corretamente a solicitação de confirmação de pagamento.
+- Necessita de revisão humana: Não.
+
+**Comparação e avaliação:**
+
+Os cinco modelos (Gemini, ChatGPT, Claude, DeepSeek e Microsoft Copilot) identificaram corretamente a categoria Pagamento e apresentaram justificativas coerentes com a mensagem.
+
+Entretanto, houve diferença na indicação de revisão humana. Gemini, Claude, DeepSeek e Microsoft Copilot responderam que não era necessária, enquanto ChatGPT indicou revisão humana devido à necessidade de verificar o registro financeiro.
+
+Essa diferença demonstra que os modelos podem interpretar de maneiras distintas os critérios de revisão humana. A classificação correta não significa que o pagamento foi efetivamente identificado. A confirmação deve ser realizada por um funcionário ou sistema financeiro autorizado.
