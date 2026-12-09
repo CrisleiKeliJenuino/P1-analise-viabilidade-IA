@@ -135,3 +135,20 @@ Formato da resposta:
 
 Mensagem do aluno:
 [INSERIR MENSAGEM AQUI]
+
+## 7. Testes do prompt
+
+### Teste 1 — Problema de acesso ao AVA
+
+**Mensagem utilizada:**
+
+"Estou tentando entrar no AVA, mas aparece uma mensagem dizendo que minha senha está inválida. Já tentei novamente e não consigo acessar as aulas."
+
+**Modelo utilizado:** Gemini
+
+**Resultado obtido:**
+- Categoria: Acesso ao AVA
+- Justificativa: O aluno relata dificuldade para entrar no Ambiente Virtual de Aprendizagem (AVA) devido a uma mensagem de senha inválida, impedindo o acesso às aulas.
+- Necessita de revisão humana: Não.
+
+**Avaliação:** O resultado foi considerado correto. O modelo identificou adequadamente o assunto da mensagem e apresentou uma justificativa coerente, seguindo o formato definido no prompt.
