@@ -39,3 +39,19 @@ O processo de atendimento pode ser dividido nas seguintes atividades:
 As atividades de interpretação de mensagens e elaboração de respostas podem se beneficiar de modelos de linguagem (LLMs), pois envolvem compreender textos escritos em linguagem natural e produzir textos.
 
 Já atividades como encaminhamento podem utilizar regras previamente definidas. Decisões acadêmicas e financeiras exigem análise responsável e não devem ser delegadas exclusivamente à inteligência artificial.
+
+## 4. Funcionalidades selecionadas para análise
+
+Foram selecionadas três funcionalidades para avaliar a viabilidade do uso de inteligência artificial:
+
+### 4.1 Classificação de mensagens
+
+Identificar o assunto principal de cada mensagem recebida, como matrícula, pagamento, acesso ao AVA ou dúvidas acadêmicas.
+
+### 4.2 Encaminhamento de solicitações
+
+Direcionar cada solicitação ao setor responsável, de acordo com sua categoria e regras definidas pela instituição.
+
+### 4.3 Análise de solicitações de revisão de notas
+
+Analisar pedidos de revisão de notas, considerando seu impacto acadêmico e a necessidade de avaliação por um profissional responsável.
