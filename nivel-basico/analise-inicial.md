@@ -65,3 +65,13 @@ Analisar pedidos de revisão de notas, considerando seu impacto acadêmico e a n
 - **Impacto dos erros:** uma mensagem pode ser encaminhada ao setor errado, atrasando o atendimento.
 - **Alternativa simples:** utilização de formulários com categorias predefinidas ou regras baseadas em palavras-chave.
 - **Necessidade de revisão humana:** mensagens ambíguas, urgentes ou classificadas com baixa confiança devem ser verificadas por um atendente.
+
+  ### 4.2.1 Análise do encaminhamento de solicitações
+
+- **Entrada:** categoria identificada na mensagem do aluno.
+- **Resultado esperado:** direcionamento da solicitação ao setor responsável.
+- **Adequação ao uso de LLM:** não é necessário utilizar um LLM quando as categorias e os setores responsáveis já estão definidos.
+- **Possíveis erros:** regras desatualizadas, categorias incorretas ou solicitações encaminhadas ao setor errado.
+- **Impacto dos erros:** atrasos no atendimento e necessidade de transferir a solicitação para outro setor.
+- **Alternativa simples:** tabela de regras relacionando cada categoria ao setor responsável.
+- **Necessidade de revisão humana:** solicitações sem categoria definida ou que envolvam mais de um setor devem ser verificadas por um atendente.
