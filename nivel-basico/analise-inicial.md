@@ -75,3 +75,13 @@ Analisar pedidos de revisão de notas, considerando seu impacto acadêmico e a n
 - **Impacto dos erros:** atrasos no atendimento e necessidade de transferir a solicitação para outro setor.
 - **Alternativa simples:** tabela de regras relacionando cada categoria ao setor responsável.
 - **Necessidade de revisão humana:** solicitações sem categoria definida ou que envolvam mais de um setor devem ser verificadas por um atendente.
+
+  ### 4.3.1 Análise das solicitações de revisão de notas
+
+- **Entrada:** mensagem do aluno explicando o motivo da solicitação de revisão de uma nota.
+- **Resultado esperado:** organização das informações e identificação do motivo do pedido, para encaminhamento ao responsável acadêmico.
+- **Adequação ao uso de LLM:** pode auxiliar na interpretação e no resumo da solicitação, mas não deve decidir se a nota será alterada.
+- **Possíveis erros:** interpretação equivocada do pedido, omissão de informações importantes ou geração de conclusões incorretas.
+- **Impacto dos erros:** prejuízo acadêmico ao aluno e decisões injustas.
+- **Alternativa simples:** formulário padronizado para registrar o motivo da revisão e encaminhar o pedido ao professor ou setor responsável.
+- **Necessidade de revisão humana:** obrigatória. A análise e a decisão final devem ser realizadas por um profissional autorizado pela instituição.
