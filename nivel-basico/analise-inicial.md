@@ -85,3 +85,21 @@ Analisar pedidos de revisão de notas, considerando seu impacto acadêmico e a n
 - **Impacto dos erros:** prejuízo acadêmico ao aluno e decisões injustas.
 - **Alternativa simples:** formulário padronizado para registrar o motivo da revisão e encaminhar o pedido ao professor ou setor responsável.
 - **Necessidade de revisão humana:** obrigatória. A análise e a decisão final devem ser realizadas por um profissional autorizado pela instituição.
+
+  ## 5. Comparação das funcionalidades
+
+| Funcionalidade | Uso de LLM | Alternativa | Participação humana |
+|---|---|---|---|
+| Classificação de mensagens | Recomendado | Formulários e palavras-chave | Revisar casos ambíguos |
+| Encaminhamento | Não é necessário | Regras predefinidas | Verificar exceções |
+| Revisão de notas | Apenas como apoio | Formulário padronizado | Decisão humana obrigatória |
+
+### Conclusão da comparação
+
+A análise indica que o uso de modelos de linguagem pode ser vantajoso na classificação de mensagens, pois essa atividade exige interpretação de textos escritos de diferentes maneiras pelos alunos.
+
+O encaminhamento pode ser realizado por regras simples, desde que as categorias estejam corretamente definidas.
+
+Nas solicitações de revisão de notas, a inteligência artificial pode ajudar a organizar as informações, mas a decisão final deve permanecer sob responsabilidade de um profissional autorizado.
+
+Portanto, a utilização de IA deve ocorrer apenas quando apresentar benefícios reais em relação às alternativas mais simples, mantendo a supervisão humana nas atividades de maior impacto.
