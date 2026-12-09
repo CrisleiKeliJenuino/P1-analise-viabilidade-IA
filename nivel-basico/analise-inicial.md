@@ -20,3 +20,22 @@ O processo de atendimento pode ser dividido nas seguintes atividades:
 6. Consultar informações acadêmicas e administrativas.
 7. Elaborar respostas para as dúvidas dos alunos.
 8. Analisar solicitações que exigem decisões acadêmicas ou financeiras.
+
+## 3. Classificação das atividades
+
+| Atividade | Tipo principal |
+|---|---|
+| Receber e interpretar mensagens | Interpretação de linguagem |
+| Identificar o assunto | Interpretação de linguagem |
+| Classificar mensagens | Combinação de interpretação e decisão |
+| Identificar solicitações urgentes | Combinação de interpretação e regras |
+| Encaminhar solicitações | Aplicação de regras |
+| Consultar informações acadêmicas | Consulta a informações |
+| Elaborar respostas | Geração de texto |
+| Analisar solicitações acadêmicas ou financeiras | Decisão |
+
+### Análise inicial
+
+As atividades de interpretação de mensagens e elaboração de respostas podem se beneficiar de modelos de linguagem (LLMs), pois envolvem compreender textos escritos em linguagem natural e produzir textos.
+
+Já atividades como encaminhamento podem utilizar regras previamente definidas. Decisões acadêmicas e financeiras exigem análise responsável e não devem ser delegadas exclusivamente à inteligência artificial.
