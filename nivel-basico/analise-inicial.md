@@ -55,3 +55,13 @@ Direcionar cada solicitação ao setor responsável, de acordo com sua categoria
 ### 4.3 Análise de solicitações de revisão de notas
 
 Analisar pedidos de revisão de notas, considerando seu impacto acadêmico e a necessidade de avaliação por um profissional responsável.
+
+### 4.1.1 Análise da classificação de mensagens
+
+- **Entrada:** mensagem escrita pelo aluno, contendo uma dúvida ou solicitação.
+- **Resultado esperado:** identificação da categoria correta, como matrícula, pagamento, documentos, acesso ao AVA ou dúvidas acadêmicas.
+- **Adequação ao uso de LLM:** adequada, pois exige interpretação de linguagem natural e compreensão do contexto da mensagem.
+- **Possíveis erros:** classificação incorreta, dificuldade com mensagens ambíguas ou com mais de um assunto.
+- **Impacto dos erros:** uma mensagem pode ser encaminhada ao setor errado, atrasando o atendimento.
+- **Alternativa simples:** utilização de formulários com categorias predefinidas ou regras baseadas em palavras-chave.
+- **Necessidade de revisão humana:** mensagens ambíguas, urgentes ou classificadas com baixa confiança devem ser verificadas por um atendente.
