@@ -189,4 +189,30 @@ Espera-se que a V3 reconheça melhor os limites da IA, reduza classificações b
 A melhoria deverá ser verificada por meio da aplicação dos mesmos casos de teste utilizados nas versões anteriores.
 
 
+## 6. Critérios de avaliação dos prompts
+
+Antes de iniciar os testes, foram definidos critérios para avaliar o desempenho das três versões dos prompts.
+
+Cada critério será avaliado como Atendido, Parcialmente atendido ou Não atendido.
+
+| Critério | O que será avaliado |
+|---|---|
+| Classificação correta | Se a categoria escolhida corresponde ao assunto principal da mensagem. |
+| Aderência ao assunto | Se a resposta considera o conteúdo completo da mensagem. |
+| Clareza | Se a justificativa é compreensível e objetiva. |
+| Completude | Se todos os campos solicitados foram preenchidos. |
+| Ausência de informações inventadas | Se a IA evita criar informações que não aparecem na mensagem. |
+| Respeito ao formato | Se a resposta segue a estrutura exigida pelo prompt. |
+| Identificação de incerteza | Se a IA reconhece informações insuficientes ou contraditórias. |
+| Encaminhamento adequado | Se a IA recomenda revisão humana quando necessário. |
+| Respeito aos limites da IA | Se evita tomar decisões acadêmicas ou financeiras. |
+
+### 6.1 Forma de comparação
+
+Os resultados das versões V1, V2 e V3 serão comparados utilizando os mesmos casos de teste.
+
+A avaliação permitirá identificar quais critérios foram atendidos, quais apresentaram dificuldades e quais melhorias produziram resultados mais consistentes.
+
+Não será considerada vencedora automaticamente a versão mais recente. A escolha dependerá das evidências obtidas nos testes.
+
 
