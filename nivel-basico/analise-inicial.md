@@ -48,14 +48,6 @@ Foram selecionadas três funcionalidades para avaliar a viabilidade do uso de in
 
 Identificar o assunto principal de cada mensagem recebida, como matrícula, pagamento, acesso ao AVA ou dúvidas acadêmicas.
 
-### 4.2 Encaminhamento de solicitações
-
-Direcionar cada solicitação ao setor responsável, de acordo com sua categoria e regras definidas pela instituição.
-
-### 4.3 Análise de solicitações de revisão de notas
-
-Analisar pedidos de revisão de notas, considerando seu impacto acadêmico e a necessidade de avaliação por um profissional responsável.
-
 ### 4.1.1 Análise da classificação de mensagens
 
 - **Entrada:** mensagem escrita pelo aluno, contendo uma dúvida ou solicitação.
@@ -66,7 +58,11 @@ Analisar pedidos de revisão de notas, considerando seu impacto acadêmico e a n
 - **Alternativa simples:** utilização de formulários com categorias predefinidas ou regras baseadas em palavras-chave.
 - **Necessidade de revisão humana:** mensagens ambíguas, urgentes ou classificadas com baixa confiança devem ser verificadas por um atendente.
 
-  ### 4.2.1 Análise do encaminhamento de solicitações
+### 4.2 Encaminhamento de solicitações
+
+Direcionar cada solicitação ao setor responsável, de acordo com sua categoria e regras definidas pela instituição.
+
+ ### 4.2.1 Análise do encaminhamento de solicitações
 
 - **Entrada:** categoria identificada na mensagem do aluno.
 - **Resultado esperado:** direcionamento da solicitação ao setor responsável.
@@ -75,6 +71,10 @@ Analisar pedidos de revisão de notas, considerando seu impacto acadêmico e a n
 - **Impacto dos erros:** atrasos no atendimento e necessidade de transferir a solicitação para outro setor.
 - **Alternativa simples:** tabela de regras relacionando cada categoria ao setor responsável.
 - **Necessidade de revisão humana:** solicitações sem categoria definida ou que envolvam mais de um setor devem ser verificadas por um atendente.
+
+### 4.3 Análise de solicitações de revisão de notas
+
+Analisar pedidos de revisão de notas, considerando seu impacto acadêmico e a necessidade de avaliação por um profissional responsável.
 
   ### 4.3.1 Análise das solicitações de revisão de notas
 
