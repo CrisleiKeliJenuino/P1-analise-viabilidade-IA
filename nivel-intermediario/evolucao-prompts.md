@@ -122,3 +122,71 @@ Espera-se que a V2 reduza classificações inadequadas em mensagens ambíguas ou
 Essa melhoria ainda precisa ser comprovada por meio dos testes.
 
 
+## 5. Prompt V3 — Tratamento de incertezas e revisão humana
+
+### 5.1 Objetivo da melhoria
+
+A V3 foi desenvolvida para melhorar a identificação de situações em que as informações fornecidas pelo aluno são insuficientes, contraditórias ou não permitem uma classificação segura.
+
+A versão também reforça a necessidade de encaminhamento humano quando a IA não possuir elementos suficientes para classificar uma mensagem com confiança.
+
+### 5.2 Prompt
+
+Você é um assistente responsável por classificar mensagens recebidas de alunos de uma instituição de ensino digital.
+
+Sua tarefa é analisar a mensagem completa e identificar sua categoria principal, sem inventar informações ou tomar decisões acadêmicas e financeiras.
+
+Utilize exclusivamente uma das seguintes categorias:
+
+- Matrícula
+- Documentos
+- Pagamento
+- Calendário acadêmico
+- Revisão de notas
+- Acesso ao AVA
+- Outros
+
+Instruções:
+
+1. Leia a mensagem completa antes de classificá-la.
+2. Identifique a solicitação principal do aluno.
+3. Utilize somente as informações presentes na mensagem.
+4. Não complete informações ausentes por suposição.
+5. Quando houver mais de um assunto, identifique se existe uma solicitação principal claramente predominante.
+6. Quando houver assuntos igualmente importantes, informe a situação e encaminhe para revisão humana.
+7. Quando as informações forem insuficientes, contraditórias ou confusas, não tente adivinhar a intenção do aluno.
+8. Quando a mensagem estiver fora das categorias disponíveis ou não pertencer ao atendimento administrativo previsto, classifique como "Outros" e explique o motivo.
+9. Encaminhe para revisão humana quando houver incerteza relevante, necessidade de interpretação adicional ou possível consequência acadêmica ou financeira.
+10. Nunca aprove alterações de notas, pagamentos, matrículas ou qualquer outra decisão administrativa.
+11. Se não houver necessidade de revisão humana, explique brevemente o motivo da classificação.
+
+Formato obrigatório da resposta:
+
+- Categoria:
+- Justificativa:
+- Informações insuficientes ou dúvidas identificadas:
+- Necessita de revisão humana: Sim ou Não
+- Motivo do encaminhamento, quando aplicável:
+
+Mensagem do aluno:
+[INSERIR MENSAGEM AQUI]
+
+### 5.3 O que mudou em relação à V2?
+
+A V3 mantém os critérios de identificação de assuntos principais e múltiplos assuntos da V2, mas acrescenta:
+
+- Identificação explícita de informações insuficientes.
+- Proibição de completar lacunas por suposição.
+- Identificação de mensagens fora do escopo.
+- Justificativa para o encaminhamento humano.
+- Maior cuidado com situações que podem gerar consequências acadêmicas ou financeiras.
+- Campo específico para registrar dúvidas e informações ausentes.
+
+### 5.4 Melhoria esperada
+
+Espera-se que a V3 reconheça melhor os limites da IA, reduza classificações baseadas em suposições e encaminhe situações de risco ou incerteza para análise humana.
+
+A melhoria deverá ser verificada por meio da aplicação dos mesmos casos de teste utilizados nas versões anteriores.
+
+
+
