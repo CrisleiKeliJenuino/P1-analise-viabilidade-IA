@@ -264,3 +264,13 @@ Os testes realizados demonstraram que os cinco modelos conseguiram identificar c
 Esses resultados mostram que os modelos de linguagem podem auxiliar na classificação de mensagens, mas suas respostas precisam ser avaliadas, pois podem apresentar interpretações diferentes diante de uma mesma situação.
 
 Conclui-se que a IA pode ser utilizada como ferramenta de apoio à organização do atendimento, desde que existam critérios bem definidos e supervisão humana, especialmente nos casos que envolvam informações financeiras ou decisões acadêmicas.
+
+### Limitações e variação dos modelos
+
+Os testes também evidenciaram limitações dos modelos de linguagem. Mesmo utilizando o mesmo prompt e as mesmas mensagens, os modelos apresentaram diferenças na indicação da necessidade de revisão humana.
+
+Isso demonstra que as respostas de uma IA não são necessariamente iguais ou definitivas. A interpretação pode variar conforme o modelo utilizado, as instruções fornecidas no prompt e a complexidade da mensagem.
+
+Além disso, foram analisadas apenas três mensagens fictícias. Portanto, os resultados não são suficientes para garantir que os modelos terão o mesmo desempenho em todas as situações reais de atendimento.
+
+Por esse motivo, é necessário testar diferentes exemplos, revisar os critérios do prompt e manter a supervisão humana, principalmente quando houver possíveis consequências acadêmicas ou financeiras.
