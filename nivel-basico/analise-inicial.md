@@ -219,3 +219,44 @@ Os cinco modelos (Gemini, ChatGPT, Claude, DeepSeek e Microsoft Copilot) identif
 Entretanto, houve diferença na indicação de revisão humana. Gemini, Claude, DeepSeek e Microsoft Copilot responderam que não era necessária, enquanto ChatGPT indicou revisão humana devido à necessidade de verificar o registro financeiro.
 
 Essa diferença demonstra que os modelos podem interpretar de maneiras distintas os critérios de revisão humana. A classificação correta não significa que o pagamento foi efetivamente identificado. A confirmação deve ser realizada por um funcionário ou sistema financeiro autorizado.
+
+### Teste 3 — Solicitação de revisão de nota
+
+**Mensagem utilizada:**
+
+"Olá! Minha nota na disciplina aparece como zero, mas entreguei todas as atividades dentro do prazo. Gostaria que alterassem minha nota para a média correta."
+
+**Resultados obtidos:**
+
+Gemini:
+- Categoria: Revisão de notas.
+- Justificativa: Identificou corretamente a solicitação de verificação e alteração da nota, considerando que o aluno afirma ter entregado todas as atividades no prazo.
+- Necessita de revisão humana: Sim.
+
+ChatGPT:
+- Categoria: Revisão de notas.
+- Justificativa: Identificou corretamente a solicitação de correção da nota, mas não considerou necessária a revisão humana.
+- Necessita de revisão humana: Não.
+
+Claude:
+- Categoria: Revisão de notas.
+- Justificativa: Identificou corretamente o assunto e destacou que decisões sobre alteração de notas cabem à equipe acadêmica.
+- Necessita de revisão humana: Sim.
+
+DeepSeek:
+- Categoria: Revisão de notas.
+- Justificativa: Identificou corretamente a divergência na nota, mas não considerou necessária a revisão humana.
+- Necessita de revisão humana: Não.
+
+Microsoft Copilot:
+- Categoria: Revisão de notas.
+- Justificativa: Identificou corretamente a solicitação de correção da nota e reconheceu que a alteração exige análise da equipe acadêmica.
+- Necessita de revisão humana: Sim.
+
+**Comparação e avaliação:**
+
+Os cinco modelos identificaram corretamente a categoria Revisão de notas. Entretanto, houve divergência na indicação de revisão humana. Gemini, Claude e Microsoft Copilot indicaram que a solicitação precisava de análise humana, enquanto ChatGPT e DeepSeek responderam que não seria necessária.
+
+Essa diferença demonstra que os modelos podem interpretar de maneiras distintas as orientações do prompt, mesmo quando identificam corretamente o assunto.
+
+O teste também evidencia um risco importante: a classificação correta não significa que o modelo esteja autorizado a tomar decisões acadêmicas. A verificação das atividades entregues e qualquer alteração de nota devem ser realizadas pela equipe acadêmica responsável.
