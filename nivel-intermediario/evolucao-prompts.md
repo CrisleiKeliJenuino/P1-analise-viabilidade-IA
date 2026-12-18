@@ -61,3 +61,64 @@ A V1 será a versão de referência. As próximas versões serão avaliadas cons
 - **V2:** melhoria dos critérios para mensagens ambíguas e com mais de um assunto.
 - **V3:** inclusão de orientações mais precisas sobre incerteza e encaminhamento para análise humana.
 
+## 4. Prompt V2 — Tratamento de ambiguidades e múltiplos assuntos
+
+### 4.1 Objetivo da melhoria
+
+A V2 foi desenvolvida para reduzir erros na classificação de mensagens que apresentam mais de um assunto, informações contraditórias ou dúvidas que não permitem identificar claramente a solicitação principal.
+
+A melhoria consiste em detalhar os critérios que devem ser utilizados para identificar essas situações e encaminhá-las para revisão humana.
+
+### 4.2 Prompt
+
+Você é um assistente responsável por classificar mensagens recebidas de alunos de uma instituição de ensino digital.
+
+Sua tarefa é ler a mensagem completa e identificar sua categoria principal.
+
+Utilize exclusivamente uma das seguintes categorias:
+
+- Matrícula
+- Documentos
+- Pagamento
+- Calendário acadêmico
+- Revisão de notas
+- Acesso ao AVA
+- Outros
+
+Instruções:
+
+1. Analise o conteúdo completo da mensagem antes de classificá-la.
+2. Identifique a solicitação principal do aluno.
+3. Não invente informações nem presuma dados que não foram apresentados.
+4. Quando houver mais de um assunto, verifique se existe uma solicitação claramente predominante.
+5. Se houver uma solicitação principal identificável, classifique por ela e informe os demais assuntos na justificativa.
+6. Se os assuntos tiverem a mesma importância ou não for possível identificar a solicitação principal, encaminhe para revisão humana.
+7. Se a mensagem apresentar informações contraditórias ou insuficientes para uma classificação segura, encaminhe para revisão humana.
+8. Não tome decisões acadêmicas ou financeiras.
+
+Formato da resposta:
+
+- Categoria:
+- Justificativa:
+- Necessita de revisão humana: Sim ou Não
+
+Mensagem do aluno:
+[INSERIR MENSAGEM AQUI]
+
+### 4.3 O que mudou em relação à V1?
+
+A V2 mantém as categorias e o formato de resposta da V1, mas acrescenta critérios específicos para:
+
+- Identificação de uma solicitação principal.
+- Registro de assuntos secundários na justificativa.
+- Tratamento de mensagens com assuntos igualmente importantes.
+- Identificação de informações contraditórias ou insuficientes.
+- Encaminhamento para revisão humana quando não houver segurança na classificação.
+
+### 4.4 Melhoria esperada
+
+Espera-se que a V2 reduza classificações inadequadas em mensagens ambíguas ou com múltiplos assuntos, aumentando a segurança do encaminhamento para análise humana.
+
+Essa melhoria ainda precisa ser comprovada por meio dos testes.
+
+
