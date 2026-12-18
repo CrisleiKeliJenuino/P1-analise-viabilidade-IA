@@ -48,7 +48,7 @@ Foram selecionadas três funcionalidades para avaliar a viabilidade do uso de in
 
 Identificar o assunto principal de cada mensagem recebida, como matrícula, pagamento, acesso ao AVA ou dúvidas acadêmicas.
 
-### 4.1.1 Análise da classificação de mensagens
+#### 4.1.1 Análise da classificação de mensagens
 
 - **Entrada:** mensagem escrita pelo aluno, contendo uma dúvida ou solicitação.
 - **Resultado esperado:** identificação da categoria correta, como matrícula, pagamento, documentos, acesso ao AVA ou dúvidas acadêmicas.
@@ -58,11 +58,11 @@ Identificar o assunto principal de cada mensagem recebida, como matrícula, paga
 - **Alternativa simples:** utilização de formulários com categorias predefinidas ou regras baseadas em palavras-chave.
 - **Necessidade de revisão humana:** mensagens ambíguas, urgentes ou classificadas com baixa confiança devem ser verificadas por um atendente.
 
-### 4.2 Encaminhamento de solicitações
+#### 4.2 Encaminhamento de solicitações
 
 Direcionar cada solicitação ao setor responsável, de acordo com sua categoria e regras definidas pela instituição.
 
- ### 4.2.1 Análise do encaminhamento de solicitações
+#### 4.2.1 Análise do encaminhamento de solicitações
 
 - **Entrada:** categoria identificada na mensagem do aluno.
 - **Resultado esperado:** direcionamento da solicitação ao setor responsável.
@@ -76,7 +76,7 @@ Direcionar cada solicitação ao setor responsável, de acordo com sua categoria
 
 Analisar pedidos de revisão de notas, considerando seu impacto acadêmico e a necessidade de avaliação por um profissional responsável.
 
-  ### 4.3.1 Análise das solicitações de revisão de notas
+#### 4.3.1 Análise das solicitações de revisão de notas
 
 - **Entrada:** mensagem do aluno explicando o motivo da solicitação de revisão de uma nota.
 - **Resultado esperado:** organização das informações e identificação do motivo do pedido, para encaminhamento ao responsável acadêmico.
@@ -257,6 +257,10 @@ Microsoft Copilot:
 
 Os cinco modelos identificaram corretamente a categoria Revisão de notas. Entretanto, houve divergência na indicação de revisão humana. Gemini, Claude e Microsoft Copilot indicaram que a solicitação precisava de análise humana, enquanto ChatGPT e DeepSeek responderam que não seria necessária.
 
-Essa diferença demonstra que os modelos podem interpretar de maneiras distintas as orientações do prompt, mesmo quando identificam corretamente o assunto.
+### Conclusão geral dos testes
 
-O teste também evidencia um risco importante: a classificação correta não significa que o modelo esteja autorizado a tomar decisões acadêmicas. A verificação das atividades entregues e qualquer alteração de nota devem ser realizadas pela equipe acadêmica responsável.
+Os testes realizados demonstraram que os cinco modelos conseguiram identificar corretamente a categoria principal das três mensagens analisadas. Entretanto, foram observadas diferenças na indicação da necessidade de revisão humana, principalmente nas solicitações relacionadas a pagamentos e revisão de notas.
+
+Esses resultados mostram que os modelos de linguagem podem auxiliar na classificação de mensagens, mas suas respostas precisam ser avaliadas, pois podem apresentar interpretações diferentes diante de uma mesma situação.
+
+Conclui-se que a IA pode ser utilizada como ferramenta de apoio à organização do atendimento, desde que existam critérios bem definidos e supervisão humana, especialmente nos casos que envolvam informações financeiras ou decisões acadêmicas.
