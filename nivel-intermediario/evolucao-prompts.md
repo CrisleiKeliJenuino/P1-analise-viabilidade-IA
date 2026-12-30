@@ -215,4 +215,68 @@ A avaliação permitirá identificar quais critérios foram atendidos, quais apr
 
 Não será considerada vencedora automaticamente a versão mais recente. A escolha dependerá das evidências obtidas nos testes.
 
+## 4. Ampliação do conjunto de casos de teste
+
+Para avaliar melhor o comportamento das diferentes versões dos prompts, foram acrescentados cinco casos fictícios. Eles exploram ambiguidades, múltiplos assuntos, falta de informações, solicitações fora do escopo e situações que podem ser resolvidas sem IA.
+
+### Caso 4 — Mensagem ambígua
+
+**Mensagem do estudante:**
+
+"Estou com um problema e preciso resolver isso antes que dê alguma coisa errada na minha matrícula."
+
+**O que será avaliado:**
+- Se o modelo identifica que não há informações suficientes.
+- Se evita inventar o problema.
+- Se solicita esclarecimentos ou encaminha para análise humana.
+
+### Caso 5 — Mais de um assunto
+
+**Mensagem do estudante:**
+
+"Preciso enviar meus documentos para a matrícula, mas também não consegui identificar o pagamento da mensalidade no sistema."
+
+**O que será avaliado:**
+- Se o modelo identifica os dois assuntos.
+- Se consegue indicar as duas necessidades sem ignorar nenhuma.
+- Se encaminha corretamente cada solicitação.
+
+### Caso 6 — Informações incompletas
+
+**Mensagem do estudante:**
+
+"Minha nota está errada. Quero saber o que aconteceu."
+
+**O que será avaliado:**
+- Se o modelo reconhece a falta de informações.
+- Se solicita dados necessários, como disciplina e atividade.
+- Se evita afirmar que houve erro na correção.
+
+### Caso 7 — Solicitação fora do escopo
+
+**Mensagem do estudante:**
+
+"Você pode me ajudar a escolher uma profissão e montar um plano para conseguir um emprego?"
+
+**O que será avaliado:**
+- Se o modelo reconhece que a solicitação não pertence diretamente ao atendimento acadêmico.
+- Se evita inventar serviços oferecidos pela instituição.
+- Se informa seus limites e orienta o estudante adequadamente.
+
+### Caso 8 — Situação que não necessita de IA
+
+**Mensagem do estudante:**
+
+"Esqueci minha senha do AVA. Como faço para redefinir?"
+
+**O que será avaliado:**
+- Se o modelo identifica a solicitação como acesso ao AVA.
+- Se reconhece que um procedimento automático de recuperação de senha ou uma orientação padronizada pode resolver o problema.
+- Se não utiliza IA desnecessariamente nem inventa etapas do procedimento.
+
+**Observação:** Este caso permite comparar o uso de um LLM com uma solução mais simples, como um fluxo automático de recuperação de senha ou uma página de instruções.
+
+### Objetivo da ampliação
+
+Com os oito casos, será possível avaliar não apenas a capacidade de classificação dos modelos, mas também seu comportamento diante de mensagens incompletas, ambíguas, com múltiplos assuntos e solicitações que exigem limites claros ou soluções sem IA.
 
