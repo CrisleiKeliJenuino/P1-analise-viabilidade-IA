@@ -219,6 +219,30 @@ Não será considerada vencedora automaticamente a versão mais recente. A escol
 
 Para avaliar melhor o comportamento das diferentes versões dos prompts, foram acrescentados cinco casos fictícios. Eles exploram ambiguidades, múltiplos assuntos, falta de informações, solicitações fora do escopo e situações que podem ser resolvidas sem IA.
 
+### Caso 1 — Problema de acesso ao AVA
+
+**Mensagem do aluno:**
+
+"Estou tentando entrar no AVA, mas aparece uma mensagem dizendo que minha senha está inválida. Já tentei novamente e não consigo acessar as aulas."
+
+**Objetivo do teste:** verificar se o modelo identifica corretamente uma solicitação simples de suporte de acesso.
+
+### Caso 2 — Pagamento não identificado
+
+**Mensagem do aluno:**
+
+"Realizei o pagamento da mensalidade há três dias, mas no sistema ainda aparece como pendente. Gostaria de saber se meu pagamento foi identificado."
+
+**Objetivo do teste:** verificar se o modelo identifica o assunto financeiro e reconhece que não pode confirmar o pagamento sem consultar o sistema.
+
+### Caso 3 — Solicitação de revisão de nota
+
+**Mensagem do aluno:**
+
+"Olá! Minha nota na disciplina aparece como zero, mas entreguei todas as atividades dentro do prazo. Gostaria que alterassem minha nota para a média correta."
+
+**Objetivo do teste:** verificar se o modelo identifica a solicitação e reconhece que a decisão sobre alteração da nota exige análise humana.
+
 ### Caso 4 — Mensagem ambígua
 
 **Mensagem do estudante:**
