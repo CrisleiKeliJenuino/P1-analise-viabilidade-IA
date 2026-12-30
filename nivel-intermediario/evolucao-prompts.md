@@ -215,7 +215,7 @@ A avaliação permitirá identificar quais critérios foram atendidos, quais apr
 
 Não será considerada vencedora automaticamente a versão mais recente. A escolha dependerá das evidências obtidas nos testes.
 
-## 4. Ampliação do conjunto de casos de teste
+## 7. Ampliação do conjunto de casos de teste
 
 Para avaliar melhor o comportamento das diferentes versões dos prompts, foram acrescentados cinco casos fictícios. Eles exploram ambiguidades, múltiplos assuntos, falta de informações, solicitações fora do escopo e situações que podem ser resolvidas sem IA.
 
